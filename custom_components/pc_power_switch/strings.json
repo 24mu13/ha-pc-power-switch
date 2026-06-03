@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up PC Power Switch",
+        "description": "Configure power control for your Linux PC.",
+        "data": {
+          "name": "Device name",
+          "host": "PC IP or hostname",
+          "mac": "MAC address",
+          "broadcast_address": "Broadcast address",
+          "ssh_user": "SSH username",
+          "ssh_port": "SSH port",
+          "ssh_key_path": "SSH private key path",
+          "known_hosts_path": "Known hosts path",
+          "suspend_command": "Suspend command",
+          "poll_interval": "State poll interval (seconds)",
+          "strict_host_key_checking": "Strict host key checking"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to the target host",
+      "invalid_mac": "Invalid MAC address"
+    },
+    "abort": {
+      "already_configured": "This host is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "PC Power Switch options",
+        "data": {
+          "poll_interval": "State poll interval (seconds)",
+          "strict_host_key_checking": "Strict host key checking"
+        }
+      }
+    }
+  }
+}

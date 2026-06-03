@@ -1,0 +1,8 @@
+{
+  "name": "PC Power Switch",
+  "country": "*",
+  "homeassistant": "2024.6.0",
+  "render_readme": true,
+  "filename": false,
+  "content_in_root": false
+}
