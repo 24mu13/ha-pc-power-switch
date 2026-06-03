@@ -38,7 +38,7 @@ sudo visudo
 ```
 
 - SSH key auth from Home Assistant to Debian must already be configured.
-    - on HS 
+    - on HA 
     ```bash
     mkdir -p /config/.ssh
     chmod 700 /config/.ssh
